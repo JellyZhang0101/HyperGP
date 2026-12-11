@@ -1,0 +1,14 @@
+# Only the release source and documentation are tracked.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!train.py
+!utils/
+!utils/*.py
+!models/
+!models/__init__.py
+!models/Transformer.py
+!models/Trans_modules.py
+**/__pycache__/
+*.pyc
